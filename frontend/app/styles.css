@@ -1,0 +1,8 @@
+:root { color-scheme: dark; font-family: Arial, sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #08111f; color: #e9f2ff; }
+main { max-width: 760px; margin: 0 auto; padding: 15vh 24px; }
+h1 { font-size: clamp(2.5rem, 8vw, 5rem); line-height: 1; margin: 12px 0 24px; }
+.eyebrow { color: #64d9b4; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.copy { color: #b5c3d8; font-size: 1.125rem; line-height: 1.6; }
+code { color: #64d9b4; }
